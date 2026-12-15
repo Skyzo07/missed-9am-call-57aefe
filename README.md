@@ -13,3 +13,23 @@ node main.ts
 ```
 
 It writes the line to `/output/entry.txt`.
+
+## Why this line
+
+The excuse flips the usual script: the speaker did show up at 9 AM,
+prepared enough to deliver a full update — just to entirely the wrong
+room. That makes the failure one of aim, not effort, which is far
+easier to forgive. The pause before "confidently" is the hinge: it
+lets the reader picture the update landing, uninterrupted, on people
+who had no idea who this person was, and "strangers" saves the
+strangest detail for the very last word. No alarm clock, no traffic,
+no vague emergency — just a specific, self-inflicted mix-up that
+anyone who has ever clicked the wrong meeting link can see
+themselves in.
+
+## Output contract
+
+`main.ts` writes exactly one trimmed line, terminated by a single
+newline, to `/output/entry.txt`. It guards that contract before
+writing and reads the file back afterwards, so a truncated or
+re-encoded entry fails loudly instead of shipping silently.
